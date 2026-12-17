@@ -1,0 +1,39 @@
+remote.py
+  s_f304787818bd72::t_98d19f94246e0b 1-321
+pyproject.toml
+  s_f304787818bd72::t_608a73c3154e87 1-10
+smoke.py
+  s_f304787818bd72::t_f91407bce282f9 1-279
+README.md
+  s_f304787818bd72::t_6e73f524a65558 1-234
+.dockerignore
+  s_f304787818bd72::t_0d187bbec3e99a 1-4
+server.py
+  s_f304787818bd72::t_58bfa375495339 1-1697
+LICENSE
+  s_f304787818bd72::t_4272282466faff 1-21
+Dockerfile
+  s_f304787818bd72::t_dce39fd5a31564 1-11
+remote_test.py
+  s_f304787818bd72::t_904a1fc69abc58 1-100
+uv.lock
+  s_f304787818bd72::t_27439b8e44c434 1-845
+.gitignore
+  s_f304787818bd72::t_9d4a28b6f78e46 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7712e9fa8ff02f8e8f29f91c95b6862c299fd166",
+  "prompts": {},
+  "sessions": {
+    "s_f304787818bd72": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c541932e-fdf5-46f0-9939-7e6aa995bf9a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "xFlaviews <flaviusmironcatalin@gmail.com>"
+    }
+  }
+}
