@@ -225,7 +225,9 @@ def _page(rid, client, error="", email="", status=200):
     err = f'<div class="err">{html.escape(error)}</div>' if error else ""
     return HTMLResponse(PAGE.format(title=html.escape(TITLE), rid=html.escape(rid), client=html.escape(client), error=err, email=html.escape(email)),
                         status_code=status, headers={"Cache-Control": "no-store", "X-Frame-Options": "DENY",
-                                                     "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'"})
+                                                     # no form-action: Chrome applies it to the redirect after the POST too, so 'self'
+                                                     # blocks the way back to the client (chatgpt.com, claude.ai, localhost)
+                                                     "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'"})
 
 
 def _client_name(rid):
