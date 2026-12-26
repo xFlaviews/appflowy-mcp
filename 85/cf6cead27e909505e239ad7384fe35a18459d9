@@ -1,0 +1,19 @@
+remote.py
+  s_3aff67a7c5a6ae::t_48a3abd84ba2ee 228-230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "85cf6cead27e909505e239ad7384fe35a18459d9",
+  "prompts": {},
+  "sessions": {
+    "s_3aff67a7c5a6ae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8f977a9b-76d8-444b-b63d-7122258685be",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "xFlaviews <flaviusmironcatalin@gmail.com>"
+    }
+  }
+}
